@@ -1,0 +1,9 @@
+{
+  "configuration": "CNN_FC,freq512,layers2,DI1,HR1,grade1,diff1,freq1,subnet1",
+  "extraction": "Only the active CNN and complex frequency blocks are retained. The regression class name is descriptive. Parameter names and tensor operations are unchanged.",
+  "generated_files": {
+    "complex_layers.py": "b7c28162a9c565e5711eabd074b96de6fa48d0df2d33105fd487d2885d0c5638",
+    "model.py": "438cd174789ee6b238cc34c87cbde0b4a0e2415e95e8789189b3a9cf6a8c1d60"
+  },
+  "model_name": "RingHyTiFNet"
+}

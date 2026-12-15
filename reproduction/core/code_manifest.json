@@ -1,0 +1,17 @@
+{
+  "architecture_manifest.json": "945712b125dfc2b64265551738136a8aff3bb9da367d53358dfbe8b763f59fa7",
+  "checkpoint.py": "e79fb6ebb259705cdbbd90fd6111ff78249e08a287696d401543a255596af9d9",
+  "complex_layers.py": "b7c28162a9c565e5711eabd074b96de6fa48d0df2d33105fd487d2885d0c5638",
+  "metrics_baselines.py": "f6911f5c8f70b758f87de0ddadf2ff5b42dbb878d7029bc11575a29a97f79c1b",
+  "model.py": "438cd174789ee6b238cc34c87cbde0b4a0e2415e95e8789189b3a9cf6a8c1d60",
+  "protocol_frozen.json": "aa2d2722edee6a35946876715f7bd03a773b455ed4365f2cd5c666fa1d679f20",
+  "run_model.py": "90fb1e7b65d06b5810ebd95e403639a56040706220d5630f8fa5330f2c677038",
+  "run_no_waveform.py": "02afb6cf6e880858c6ec27ebbc350425835ca6a595a3bd44b6da8019f1c60b5c",
+  "run_stages.py": "4cda5fd7f3d47b8c17ebd0f5337079eeb2cece3192e58213207f12af5e2d12ad",
+  "static_metrics.py": "b88aada3f80ea3c823764a219c9a7d57c174650cd692888b1458822718af104c",
+  "static_training_protocol.json": "1fbdeda61a940d2894b9980651a90eeeb23597eea3b42018f011f1c88541bf0f",
+  "test_static_metrics.py": "bfb853d0aa876384fdedbcb0288475b2dd1d251d8bec8a0db1a794dc10643331",
+  "test_static_training.py": "6252362aec5bf02cea8536cb2c56d2d9912df776f452e4b6bb76d959dea3d976",
+  "train_static.py": "fa54247a8a8faeaee471231cfe86c1d8d401e2024aa299c118de68ab13f09461",
+  "waveform_protocol.json": "ce0ee6c85164cc0af6d5af49e2c951ac621eaa97b8c54176ad5505aac8941e48"
+}

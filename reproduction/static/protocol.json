@@ -1,0 +1,81 @@
+{
+  "manifest": "4c5c7030af70f760884b96f3646c6de5c0a09efc4180750a8a2ecadeeb9bdf63",
+  "checkpoint": "7bfc1111db21b74b0be7e83544bd4be93563daf4f148f84f4b05e7cc22d5bb14",
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "seeds": [
+    20261126,
+    20261127,
+    20261128,
+    20261129,
+    20261130
+  ],
+  "population": [
+    187,
+    779,
+    4581,
+    695
+  ],
+  "methods": [
+    "carry",
+    "direct",
+    "pooled",
+    "personal"
+  ],
+  "contrasts": [
+    [
+      "personal",
+      "carry"
+    ],
+    [
+      "personal",
+      "direct"
+    ],
+    [
+      "personal",
+      "pooled"
+    ],
+    [
+      "pooled",
+      "carry"
+    ],
+    [
+      "pooled",
+      "direct"
+    ],
+    [
+      "direct",
+      "carry"
+    ]
+  ],
+  "metric": "Mean window prediction per reconstructed group, absolute error versus its common BP, average groups within each registration, then registrations equally; five seed-specific MAEs averaged. Sample SD across target seeds separately.",
+  "interval": "2000 paired cluster bootstrap draws, seed 20261127. Two linked ID pairs resampled jointly. Preserve equal registration weighting by dividing each draw by sampled registration count. Conditional on fitted models.",
+  "training": "Strict EMA initialization from either the VitalDB-only source or the archived source. Pooled fine-tuning uses calibration windows in the training folds and selects the epoch by validation-registration MAE, including epoch zero. Both personal branches use the held-out registration's calibration windows only. Use the reverse_time transform throughout.",
+  "archived_checkpoint": "26f4637dec60b1f68066e1ecb923bc5071da1472614bd31ce875418a79f02c7a",
+  "evaluation_methods": [
+    "carry",
+    "BC",
+    "P",
+    "PF",
+    "PDA",
+    "PDAF"
+  ],
+  "training_policy": {
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "huber_delta": 5.0,
+    "extra_l2": 0.0005,
+    "gradient_clip": 0.5,
+    "pooled_batch_size": 32,
+    "inference_batch_size": 128,
+    "pooled_max_epochs": 200,
+    "personal_max_epochs": 100,
+    "patience": 3
+  },
+  "reference_policy": "Carry the reference BP unchanged. BC adds the reference BP to the pooled prediction and subtracts the pooled estimate at the same calibration reference. PF starts at P. PDAF starts at the selected pooled state."
+}

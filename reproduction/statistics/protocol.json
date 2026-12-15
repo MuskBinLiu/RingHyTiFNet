@@ -1,0 +1,29 @@
+{
+  "id": "R1M4_R2p5_post_results_repeated_statistics_v1_20261127",
+  "status": "post_results_supplementary_analysis_specified_before_new_statistics",
+  "seeds": [20261126, 20261127, 20261128, 20261129, 20261130],
+  "folds": [0, 1, 2, 3, 4],
+  "bootstrap_repetitions": 2000,
+  "bootstrap_seed": 20261127,
+  "static_unit": "663 reconstructed candidate means from4368 windows/184 participants. Assert a unique BP pair per candidate. Mean predictions within candidate BEFORE absolute error.",
+  "dynamic_unit": "Continuous Finapres reference, not cuff. Fixed30000 raw-unit blocks anchored to earliest retained timestamp+30000; include only complete [timestamp,timestamp+10000) windows. Average predictions and continuous reference labels within each block. Exclude and count boundary-crossing windows. Timing remains nominal, original physical time provenance unresolved.",
+  "methods_static": ["PDAF", "carry", "BC", "PDA", "NW_PDAF", "HO_F"],
+  "methods_dynamic": ["PDAF", "carry", "BC", "PDA", "NW_PDAF"],
+  "mae_primary": "Mean within participant, then equal-weight participants; report five-seed mean/sample SD. CI uses seed-average absolute unit losses and whole-participant resampling, all units retained.",
+  "mae_secondary": "Unit-weighted MAE; per-person MAE distributions; recheck source window metrics.",
+  "loa": "Bland and Altman2007 section3 unequal-repeat-count one-way ANOVA on signed unit differences, bias=grand unit mean; within=MSE; between=(MSB-MSE)/n0 where n0=(N-sum(m_i^2)/N)/(n-1); negative between component truncated at0 and disclosed. LoA=bias+/-1.96sqrt(within+between).",
+  "loa_uncertainty": "Whole-participant bootstrap refits all components; duplicate selected people are distinct clusters. Same draws across methods/outcomes/seeds. Report separate seedwise limits and CIs; mean endpoints are parameter summaries, not pooled95% intervals or prediction ensemble.",
+  "diagnostics": ["Descriptive lag1 correlation per person and pooled person-centered adjacent correlation", "Within-person error SD against mean measurement level", "Signed-error normal quantile plot, skewness/excess kurtosis", "Observed fraction beyond model-based LoA"],
+  "figures": "Times New Roman mandatory, embedded TrueType PDF and300dpiPNG, SVG editable text; no IDs/timestamps/waveforms exported; first prespecified seed20261126 for BA point display, allfive seeds reported numerically",
+  "primary_source": "https://www-users.york.ac.uk/~mb55/meas/bland2007.pdf",
+  "doi": "10.1080/10543400701329422",
+  "limitations": [
+    "Post-results analysis of fixed existing models; not a preregistered confirmation or new model selection.",
+    "Static candidate IDs are reconstructed, not verified original cuff IDs; physical chronology remains limited.",
+    "Dynamic block widths use existing raw-time assumptions; source physical-time provenance is incomplete. Blocks are not cuff events.",
+    "LoA variance model assumes independent within-person errors and stable within-person variance. Cluster CIs preserve observed dependence but do not repair variance-model misspecification; diagnostic departures must be disclosed.",
+    "Only target training seeds repeated; source pretraining and participant folds remain fixed. CI conditional on fitted models and retained sample; no multiplicity adjustment.",
+    "HO_F exists for Static only; NW removes waveform representations but retains PPG-derived HR and source pretrained parameters. This does not constitute the frequency-only architectural ablation.",
+    "No inference of clinical device validation or universal absence of PPG information."
+  ]
+}

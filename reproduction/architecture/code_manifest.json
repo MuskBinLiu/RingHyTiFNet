@@ -1,0 +1,8 @@
+{
+  "architecture_protocol.json": "89311426853ca28d1530cf0dbb46b53e5939919896669b7aa700132416591e08",
+  "baseline_backbones.py": "cdd1e7db8d88103b9b4d7ba61ab8a4b02fd4081d0272c52e1a248f31596b51dd",
+  "baseline_source_manifest.json": "5cacc32c9a7636d264d3572cbe12922e32d712cafaeb2f380f35842e067490c0",
+  "models.py": "24096c2d129f8b3e41b0d9876c3a62221f78dcb4f5e99d90d08a06dda253c00d",
+  "test_architecture.py": "4eee660b2969102795e62245deeb1dd0c91d151f142e3e73d7d61401bfc3488f",
+  "train_architecture.py": "e2db1bdb15dc5bfdcfd66ea3770915eff363773e591e6da603e54cc261c51c36"
+}

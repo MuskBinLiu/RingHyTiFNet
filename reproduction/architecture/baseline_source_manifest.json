@@ -1,0 +1,29 @@
+{
+  "Net1D/net1d.py": {
+    "classes": [
+      "MyConv1dPadSame",
+      "MyMaxPool1dPadSame",
+      "Swish",
+      "BasicBlock",
+      "BasicStage",
+      "Net1D"
+    ],
+    "sha256": "50605a48580cfb2a66ca0e80db6fca006483b1d635744076e065ee4d89062c4c",
+    "source_scope": "Archived study adaptation; hash is not claimed to identify current upstream bytes.",
+    "upstream_license": "Apache-2.0",
+    "upstream_url": "https://github.com/hsd1503/resnet1d/blob/master/net1d.py"
+  },
+  "TCN/tcn_network.py": {
+    "classes": [
+      "Chomp1d",
+      "TemporalBlock",
+      "TemporalConvNet"
+    ],
+    "sha256": "489b2e2518c42460e4f4e5141e0f86f546ec8ceaeb57f23bb851d330e195cb98",
+    "source_scope": "Archived study adaptation; hash is not claimed to identify current upstream bytes.",
+    "upstream_license": "MIT",
+    "upstream_url": "https://github.com/locuslab/TCN/blob/master/TCN/tcn.py"
+  },
+  "extracted_baseline_backbones_sha256": "cdd1e7db8d88103b9b4d7ba61ab8a4b02fd4081d0272c52e1a248f31596b51dd",
+  "historical_extracted_baseline_backbones_sha256": "fb1c12d2ea5189cc09b0beabea2cd6cc6828638da9c111f587014ad48327b74e"
+}
